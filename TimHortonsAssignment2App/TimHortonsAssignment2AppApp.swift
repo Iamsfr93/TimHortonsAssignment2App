@@ -6,12 +6,15 @@
 //
 
 import SwiftUI
-
+import SwiftData
 @main
 struct TimHortonsAssignment2AppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            //declaring Splashscreen
+            SplashScreenView()
         }
+        
+        .modelContainer(for: [Coffee.self, CartItem.self])
     }
 }
